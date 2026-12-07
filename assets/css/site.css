@@ -27,3 +27,4 @@
   .bar nav { gap: .85rem; }
   .bar nav a[href$="#contato"] { display: inline-flex; }
 }
+.profile-portrait { display: block; width: min(100%, 260px); height: auto; margin: 1.25rem 0; border-radius: 4px; }
