@@ -72,3 +72,4 @@ body > header { border-bottom: 2px solid var(--vinho); }
   .bar { transition: min-height .18s ease, padding-block .18s ease; }
   .bar img { transition: width .18s ease; }
 }
+.hero h1 { font-size: clamp(1.9rem, 4.2vw, 3.75rem); }
