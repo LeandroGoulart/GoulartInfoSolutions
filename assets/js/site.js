@@ -9,3 +9,5 @@ if (contact.email) {
   email.href = "mailto:" + contact.email;
   email.textContent = contact.email;
 }
+const footerYear = document.querySelector("[data-ano]");
+if (footerYear) footerYear.textContent = new Date().getFullYear();
