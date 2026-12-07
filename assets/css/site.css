@@ -7,3 +7,23 @@
 .foot nav a { display: inline-flex; min-height: 44px; align-items: center; }
 .foot p { margin: 0; }
 @media(max-width:700px) { .foot nav { width: 100%; margin-left: 0; } }
+
+/* Página institucional */
+.origin { background: var(--marinho); color: var(--nevoa); padding: clamp(2.5rem, 6vw, 5rem) 0; }
+.origin h1 { max-width: 16ch; }
+.origin p:not(.location) { max-width: 65ch; }
+.origin h1 + p { font-size: 1.3rem; }
+.profile { display: grid; grid-template-columns: 1fr 2fr; gap: 4%; padding: 3rem 0; }
+.profile p:first-child { margin-top: 0; }
+.profile details { margin: 1.5rem 0; padding: 1rem; border-block: 1px solid var(--linha); }
+.profile summary { cursor: pointer; font-weight: 600; }
+.profile dt { font-weight: 600; margin-top: .75rem; }
+.profile dd { margin: 0; }
+.bar nav [aria-current="page"] { text-decoration: underline; text-underline-offset: .3em; }
+@media (max-width: 700px) {
+  .profile { display: block; }
+  .profile h2 { margin-bottom: 1rem; }
+  .bar { flex-wrap: wrap; gap: 0 1rem; padding: .65rem 0; }
+  .bar nav { gap: .85rem; }
+  .bar nav a[href$="#contato"] { display: inline-flex; }
+}
