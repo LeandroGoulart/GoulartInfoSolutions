@@ -41,3 +41,10 @@
 .process li { color: var(--prata); }
 .process li strong { color: var(--nevoa); }
 #para-parceiros .eyebrow::before { background: var(--vermelho-sobre-claro); }
+
+/* Mantém os destinos das âncoras visíveis abaixo da navegação. */
+body > header { position: sticky; top: 0; z-index: 1; }
+html { scroll-padding-top: calc(86px + 1rem); }
+@media (max-width: 700px) {
+  html { scroll-padding-top: calc(110px + 1rem); }
+}
