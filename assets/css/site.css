@@ -56,10 +56,13 @@ html { scroll-padding-top: calc(86px + 1rem); }
 
 body > header { border-bottom: 2px solid var(--vinho); }
 .bar { border-bottom: 0; }
-.compact .bar { min-height: 64px; }
+.bar img.compact-mark { display: none; }
+.compact .bar { min-height: 56px; }
 .compact .bar img { width: 180px; }
 @media (max-width: 700px) {
-  .compact .bar { min-height: 56px; padding-block: .2rem; }
+  .compact .bar { min-height: 50px; padding-block: 0; }
+  .compact .bar img:not(.compact-mark) { display: none; }
+  .compact .bar img.compact-mark { display: block; width: 40px; height: 40px; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .bar { transition: min-height .18s ease, padding-block .18s ease; }

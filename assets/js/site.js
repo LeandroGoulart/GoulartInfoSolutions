@@ -14,7 +14,7 @@ if (footerYear) footerYear.textContent = new Date().getFullYear();
 
 const header = document.querySelector("body > header");
 function updateHeaderSize() {
-  if (window.scrollY > 64) header.classList.add("compact");
+  if (window.scrollY > 96) header.classList.add("compact");
   else if (window.scrollY < 12) header.classList.remove("compact");
 }
 window.addEventListener("scroll", updateHeaderSize, { passive: true });
