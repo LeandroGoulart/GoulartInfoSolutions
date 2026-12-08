@@ -73,3 +73,15 @@ body > header { border-bottom: 2px solid var(--vinho); }
   .bar img { transition: width .18s ease; }
 }
 .hero h1 { font-size: clamp(1.9rem, 4.2vw, 3.75rem); }
+
+.contact-channels { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1rem 0 1.5rem; }
+.cform { max-width: 44rem; }
+.cform__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
+.contact .cform__field { margin: 0 0 1rem; font-size: 1rem; }
+.cform label { display: block; margin-bottom: .3rem; font-weight: 600; }
+.cform input, .cform textarea { width: 100%; padding: .65rem; border: 1px solid var(--linha); border-radius: var(--raio); font: inherit; }
+.cform :focus-visible { outline: 2px solid var(--sinal-sobre-claro); outline-offset: 2px; }
+.cform textarea { resize: vertical; }
+.cform__trap { display: none; }
+.cform__send { border: 0; font: inherit; font-weight: 600; cursor: pointer; }
+.cform__send:disabled { opacity: .65; cursor: wait; }
